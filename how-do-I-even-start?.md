@@ -1,0 +1,1 @@
+Just tell the agent where the scripts are, in IDA select FILE / SCRIPT FILE and select and done AI has full access, and in ghidra Script manager and add it manually creating a new jython script or drop t he script where ghidra script folder is and run it. Ghidra Scripts are usually in: C:\Users\UserName\ghidra_scripts
